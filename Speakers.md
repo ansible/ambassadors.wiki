@@ -41,4 +41,4 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
  * (FIXME: abstract forthcoming)
 
 * Walter Bentley (walter.bentley at rackspace dot com) -- Ansible and OpenStack
- * (FIXME: abstract forthcoming)
+ * How Rackspace Is Deploying OpenStack With Ansible
