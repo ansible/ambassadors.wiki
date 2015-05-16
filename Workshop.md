@@ -15,6 +15,6 @@ For those planning to give the workshop and are developing their own,
 some starting points
 
 - <https://github.com/ansible-provisioning/workshop-provisioning>
-
+- <https://github.com/bbaassssiiee/vagransible>
 
 **Please add**
