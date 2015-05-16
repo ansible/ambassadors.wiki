@@ -14,9 +14,12 @@ A great set of tips can be found [here](https://docs.google.com/document/d/12G-O
 
 Every meetup needs speakers; they are the lifeblood of any meetup. Here are some [tips and tricks](Speakers) for finding speakers for your meetup.
 
+## Books and Materials
+
+See [coupons and other information about books and other Ansible-related materials](Books and Materials) to help entice people to come to your meetups.
 ## Workshops and demos
 
-A starting point with [tips and tricks](Workshops and Demos) for organising an Ansible workshop.
+A starting point with [tips and tricks](Workshops and Demos) for organizing an Ansible workshop.
 
 ## Reaching Out
 
