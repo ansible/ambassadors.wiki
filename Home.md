@@ -16,7 +16,7 @@ Every meetup needs speakers; they are the lifeblood of any meetup. Here are some
 
 ## Workshops and demos
 
-A starting point with [tips and tricks](Workshop) for organising an Ansible workshop.
+A starting point with [tips and tricks](Workshops and Demos) for organising an Ansible workshop.
 
 ## Reaching Out
 
