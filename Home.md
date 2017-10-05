@@ -2,6 +2,11 @@
 
 Some simple tips and guidelines to help evangelize Ansible in your area.
 
+## Finding Ansible Meetups
+
+There are many meetups already. Before starting up your own, you might just join one of them.
+[Meetups related to Ansible](https://www.meetup.com/topics/ansible/all/)
+
 ## Starting Your Meetup
 
 A reminder: Ansible Inc. can help you get your meetup off the ground. The guidelines are available on the Ansible web site [here](http://www.ansible.com/ansible-meetup-organizer).
