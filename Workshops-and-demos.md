@@ -30,8 +30,8 @@ some starting points
 When you are planning to give a live demo, during a presentation, make sure
 that you are selfsupporting.
 
-Some of the demos given in real live:
+Some of the demos given in real live meetups:
 
-- https://github.com/danvaida/Ansible-Berlin-Meetup
+- https://github.com/ansible-community/?q=meetup
 
 **Please add**
