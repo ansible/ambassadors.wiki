@@ -24,6 +24,7 @@ For those planning to give the workshop and are developing their own,
 some starting points
 
 - <https://github.com/ansible-provisioning/workshop-provisioning>
+- <https://github.com/ansible/training-content>
 - <https://github.com/bbaassssiiee/vagransible>
 
 When you are planning to give a live demo, during a presentation, make sure
