@@ -6,7 +6,7 @@ Ansible for DevOps has a perpetual 50% off coupon for those wishing to buy the b
 
 Additionally, if you would like a free copy of the book to give away to someone as a prize or something of the like, please contact Jeff Geerling ([@geerlingguy](https://twitter.com/geerlingguy)) for a link.
 
-##: Become Ansible
+## Become Ansible
 
 Written by an engineer for engineers. It's like shoulder surfing a co-worker. Get the first chapter free!
 [https://becomeansible.com](https://becomeansible.com)
