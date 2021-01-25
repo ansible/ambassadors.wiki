@@ -9,7 +9,7 @@ Additionally, if you would like a free copy of the book to give away to someone 
 ## Become Ansible
 
 Written by an engineer for engineers. It's like shoulder surfing a co-worker. Get the first chapter free!
-[https://becomeansible.com](https://becomeansible.com)
+[https://becomeansible.com](https://becomeansible.com) and a 50% off coupon for [Gumroad](https://gumroad.com/l/become-ansible/ambassadors) or [LeanPub](https://leanpub.com/becomeansible/c/ambassadors). Both coupons are available to anyone interested in the book.
 
 ## Ansible: Up and Running
 
